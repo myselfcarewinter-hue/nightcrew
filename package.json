@@ -1,0 +1,13 @@
+{
+  "name": "todo-cli",
+  "version": "2.3.1",
+  "description": "A tiny task-list CLI. Demo target for NightCrew: it has real tests and a few deliberate SonarQube findings.",
+  "type": "module",
+  "bin": { "todo": "src/cli.ts" },
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "start": "node src/cli.ts",
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "license": "MIT"
+}
