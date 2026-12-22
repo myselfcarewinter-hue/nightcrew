@@ -9,7 +9,10 @@ export function daysUntil(due: Date, now: Date): number {
 }
 
 export function relativeLabel(days: number): string {
-  return days < 0 ? "overdue" : days === 0 ? "today" : days === 1 ? "tomorrow" : `in ${days} days`;
+  if (days < 0) return "overdue";
+  if (days === 0) return "today";
+  if (days === 1) return "tomorrow";
+  return `in ${days} days`;
 }
 
 export function formatDue(due: Date, style: "iso" | "short"): string {
