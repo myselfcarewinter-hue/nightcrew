@@ -26,8 +26,7 @@ export function renameTask(tasks: Task[], id: number, title: string): Task[] {
 
 export function countOpen(tasks: Task[]): number {
   let open = 0;
-  for (let i = 0; i < tasks.length; i++) {
-    const task = tasks[i];
+  for (const task of tasks) {
     if (task !== undefined) {
       if (!task.done) {
         open++;
