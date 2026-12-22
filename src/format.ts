@@ -30,7 +30,7 @@ export function renderList(tasks: Task[], config: Config, now: Date): string {
         lines.push(formatTask(task, config, now));
       }
     } else {
-      if (task.tags && task.tags.includes("pinned")) {
+      if (task.tags?.includes("pinned")) {
         lines.unshift(formatTask(task, config, now));
       } else {
         lines.push(formatTask(task, config, now));
