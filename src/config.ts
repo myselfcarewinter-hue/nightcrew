@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from "node:fs";
 import { homedir } from "node:os";
-import { join, dirname } from "node:path";
+import { join } from "node:path";
 import type { Config } from "./types.ts";
 
 export const DEFAULT_CONFIG: Config = {
