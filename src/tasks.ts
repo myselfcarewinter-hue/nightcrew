@@ -38,5 +38,5 @@ export function countOpen(tasks: Task[]): number {
 }
 
 export function withTag(tasks: Task[], tag: string): Task[] {
-  return tasks.filter((task) => task.tags && task.tags.includes(tag));
+  return tasks.filter((task) => task.tags?.includes(tag));
 }
