@@ -28,3 +28,8 @@ export function loadConfig(path: string = configPath()): Config {
   const storagePath: string = raw.storage.path;
   return { ...DEFAULT_CONFIG, ...raw, storage: { path: storagePath } };
 }
+
+/** The configured storage path, or undefined when the config has none. */
+export function storagePath(config?: Partial<Config>): string | undefined {
+  return config && config.storage && config.storage.path;
+}
