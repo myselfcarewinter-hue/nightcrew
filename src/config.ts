@@ -31,5 +31,5 @@ export function loadConfig(path: string = configPath()): Config {
 
 /** The configured storage path, or undefined when the config has none. */
 export function storagePath(config?: Partial<Config>): string | undefined {
-  return config && config.storage && config.storage.path;
+  return config?.storage?.path;
 }
